@@ -1,27 +1,22 @@
 {
-  "version": "0.6.18",
-  "build": 24,
-  "notes": "Linux : Kooltou propose lui-même ses mises à jour (installé par son paquet), comme sur Windows et Android.",
-  "files": {
-    "android-arm": {
-      "file": "kooltou-0.6.18-arm.apk",
-      "sha256": "156637154d45f1a6696cb8bbcb1b295e10e81b83f88ea1cde6b22d405d208635",
-      "size": 17675993
-    },
-    "android-arm64": {
-      "file": "kooltou-0.6.18-arm64.apk",
-      "sha256": "4404f36080933a9bd25f3ccb7a22f7b9472876cb75ab65bbc3900afaa1b4052c",
-      "size": 18230401
-    },
-    "windows": {
-      "file": "kooltou-0.6.18-windows.zip",
-      "sha256": "e63554a76c74922bd7737e5c95c039d27600fa2db9a9ff63086f71f83b7be8b9",
-      "size": 22445914
-    },
-    "linux": {
-      "file": "kooltou-0.6.18-linux-amd64.deb",
-      "sha256": "cb4662c57d252ab4deb9b0f0c2b4741f2202104cd8eca525f980e96d2bf26eb7",
-      "size": 16336916
-    }
-  }
+    "version":  "0.6.19",
+    "build":  25,
+    "notes":  "Impression sous Windows : Kooltou ne plante plus (choix de l\u0027imprimante dans Kooltou). Contacts : envoi en lot chez Google. Flèche « répondu » sur les anciens messages. Biplace : réponse toute prête au client.",
+    "files":  {
+                  "android-arm":  {
+                                      "file":  "kooltou-0.6.19-arm.apk",
+                                      "sha256":  "750d9b048bb319e5ccf8619d9cf9aedeba6906a957761de1aeb479c4881021b4",
+                                      "size":  17690945
+                                  },
+                  "android-arm64":  {
+                                        "file":  "kooltou-0.6.19-arm64.apk",
+                                        "sha256":  "4295ac3a9115b0223c3c3cff0e87bc6b4cdd252172eb3bb161e17ce6ea9e2090",
+                                        "size":  18245933
+                                    },
+                  "windows":  {
+                                  "file":  "kooltou-0.6.19-windows.zip",
+                                  "sha256":  "134ba21e645b19254c5506305265d009e9dd4e4f399393749513364bda3b0a91",
+                                  "size":  22467980
+                              }
+              }
 }
