@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.20",
-    "build":  26,
-    "notes":  "Impression corrigée sous Windows (fenêtre Imprimer de Kooltou : imprimante, pages, copies). Nouveau : imprimer un e-mail (bouton imprimante ou Ctrl+P).",
+    "version":  "0.6.21",
+    "build":  27,
+    "notes":  "Clic droit sur les messages sélectionnés : marquer comme lu ou non lu en masse (et autres actions). Clic droit sur un dossier : « Tout marquer comme lu ».",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.20-arm.apk",
-                                      "sha256":  "7f6eea41a91d4680f7653266cf455176163971c0bd3092f1ff09f70f0f135178",
-                                      "size":  17986813
+                                      "file":  "kooltou-0.6.21-arm.apk",
+                                      "sha256":  "07fa991841dc0e3f6de8faa14189f19014ad566d977c68c418bd81319e73b79d",
+                                      "size":  17988109
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.20-arm64.apk",
-                                        "sha256":  "8a98a856f261f52a40b4f28926ddec483e9e5e5e2133f00fcdcdc101a9adc9a8",
-                                        "size":  18503349
+                                        "file":  "kooltou-0.6.21-arm64.apk",
+                                        "sha256":  "0bcf293d5e92c8f65bf7114a71276fefe818f72760e2c89069e386419fb2e680",
+                                        "size":  18510993
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.20-windows.zip",
-                                  "sha256":  "6b2a9bc6a48490ed204bda6c8fe33c92b7e3b5ea7d459713ccb9f319d601b1df",
-                                  "size":  22768404
+                                  "file":  "kooltou-0.6.21-windows.zip",
+                                  "sha256":  "5f0de80a60cc23b1816ec3a9d88af4a54187dd2cd0bd19126759957b23f81528",
+                                  "size":  22771909
                               }
               }
 }
