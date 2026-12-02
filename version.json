@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.19",
-    "build":  25,
-    "notes":  "Impression sous Windows : Kooltou ne plante plus (choix de l\u0027imprimante dans Kooltou). Contacts : envoi en lot chez Google. Flèche « répondu » sur les anciens messages. Biplace : réponse toute prête au client.",
+    "version":  "0.6.20",
+    "build":  26,
+    "notes":  "Impression corrigée sous Windows (fenêtre Imprimer de Kooltou : imprimante, pages, copies). Nouveau : imprimer un e-mail (bouton imprimante ou Ctrl+P).",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.19-arm.apk",
-                                      "sha256":  "750d9b048bb319e5ccf8619d9cf9aedeba6906a957761de1aeb479c4881021b4",
-                                      "size":  17690945
+                                      "file":  "kooltou-0.6.20-arm.apk",
+                                      "sha256":  "7f6eea41a91d4680f7653266cf455176163971c0bd3092f1ff09f70f0f135178",
+                                      "size":  17986813
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.19-arm64.apk",
-                                        "sha256":  "4295ac3a9115b0223c3c3cff0e87bc6b4cdd252172eb3bb161e17ce6ea9e2090",
-                                        "size":  18245933
+                                        "file":  "kooltou-0.6.20-arm64.apk",
+                                        "sha256":  "8a98a856f261f52a40b4f28926ddec483e9e5e5e2133f00fcdcdc101a9adc9a8",
+                                        "size":  18503349
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.19-windows.zip",
-                                  "sha256":  "134ba21e645b19254c5506305265d009e9dd4e4f399393749513364bda3b0a91",
-                                  "size":  22467980
+                                  "file":  "kooltou-0.6.20-windows.zip",
+                                  "sha256":  "6b2a9bc6a48490ed204bda6c8fe33c92b7e3b5ea7d459713ccb9f319d601b1df",
+                                  "size":  22768404
                               }
               }
 }
