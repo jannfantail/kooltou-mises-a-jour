@@ -1,22 +1,27 @@
 {
-    "version":  "0.6.21",
-    "build":  27,
-    "notes":  "Clic droit sur les messages sélectionnés : marquer comme lu ou non lu en masse (et autres actions). Clic droit sur un dossier : « Tout marquer comme lu ».",
-    "files":  {
-                  "android-arm":  {
-                                      "file":  "kooltou-0.6.21-arm.apk",
-                                      "sha256":  "07fa991841dc0e3f6de8faa14189f19014ad566d977c68c418bd81319e73b79d",
-                                      "size":  17988109
-                                  },
-                  "android-arm64":  {
-                                        "file":  "kooltou-0.6.21-arm64.apk",
-                                        "sha256":  "0bcf293d5e92c8f65bf7114a71276fefe818f72760e2c89069e386419fb2e680",
-                                        "size":  18510993
-                                    },
-                  "windows":  {
-                                  "file":  "kooltou-0.6.21-windows.zip",
-                                  "sha256":  "5f0de80a60cc23b1816ec3a9d88af4a54187dd2cd0bd19126759957b23f81528",
-                                  "size":  22771909
-                              }
-              }
+  "version": "0.6.21",
+  "build": 27,
+  "notes": "Clic droit sur les messages sélectionnés : marquer comme lu ou non lu en masse (et autres actions). Clic droit sur un dossier : « Tout marquer comme lu ».",
+  "files": {
+    "android-arm": {
+      "file": "kooltou-0.6.21-arm.apk",
+      "sha256": "07fa991841dc0e3f6de8faa14189f19014ad566d977c68c418bd81319e73b79d",
+      "size": 17988109
+    },
+    "android-arm64": {
+      "file": "kooltou-0.6.21-arm64.apk",
+      "sha256": "0bcf293d5e92c8f65bf7114a71276fefe818f72760e2c89069e386419fb2e680",
+      "size": 18510993
+    },
+    "windows": {
+      "file": "kooltou-0.6.21-windows.zip",
+      "sha256": "5f0de80a60cc23b1816ec3a9d88af4a54187dd2cd0bd19126759957b23f81528",
+      "size": 22771909
+    },
+    "linux": {
+      "file": "kooltou-0.6.21-linux-amd64.deb",
+      "sha256": "e2e8222772763fa8591095193c15a5cc11809eca3ea7bb88e990a1e3522a8d14",
+      "size": 16546306
+    }
+  }
 }
