@@ -1,22 +1,27 @@
 {
-    "version":  "0.6.22",
-    "build":  28,
-    "notes":  "Double-clic sur un e-mail : il s\u0027ouvre dans sa propre fenêtre (déplaçable, réductible). La rédaction s\u0027ouvre aussi dans une fenêtre à part : on peut lire et écrire en même temps.",
-    "files":  {
-                  "android-arm":  {
-                                      "file":  "kooltou-0.6.22-arm.apk",
-                                      "sha256":  "eaaf9cbdf4b13cb34142e03e55b257025c61c06595dda4bb580c4e7c820b55fb",
-                                      "size":  18003105
-                                  },
-                  "android-arm64":  {
-                                        "file":  "kooltou-0.6.22-arm64.apk",
-                                        "sha256":  "2d7867b0b183a9ac28f3f0be7fe2cda66f67d62d6b309bf9f102e0c61e640e22",
-                                        "size":  18518101
-                                    },
-                  "windows":  {
-                                  "file":  "kooltou-0.6.22-windows.zip",
-                                  "sha256":  "9c432bf4de3707ce2d15a8fe4e45e27200541ea1fa1ea86cea8f93598da4a997",
-                                  "size":  22784642
-                              }
-              }
+  "version": "0.6.22",
+  "build": 28,
+  "notes": "Double-clic sur un e-mail : il s'ouvre dans sa propre fenêtre (déplaçable, réductible). La rédaction s'ouvre aussi dans une fenêtre à part : on peut lire et écrire en même temps.",
+  "files": {
+    "android-arm": {
+      "file": "kooltou-0.6.22-arm.apk",
+      "sha256": "eaaf9cbdf4b13cb34142e03e55b257025c61c06595dda4bb580c4e7c820b55fb",
+      "size": 18003105
+    },
+    "android-arm64": {
+      "file": "kooltou-0.6.22-arm64.apk",
+      "sha256": "2d7867b0b183a9ac28f3f0be7fe2cda66f67d62d6b309bf9f102e0c61e640e22",
+      "size": 18518101
+    },
+    "windows": {
+      "file": "kooltou-0.6.22-windows.zip",
+      "sha256": "9c432bf4de3707ce2d15a8fe4e45e27200541ea1fa1ea86cea8f93598da4a997",
+      "size": 22784642
+    },
+    "linux": {
+      "file": "kooltou-0.6.22-linux-amd64.deb",
+      "sha256": "9fd29cf6f269126edaac8c89b0047e64a1bf2bd5ad42f162c879729c441d1204",
+      "size": 16565916
+    }
+  }
 }
