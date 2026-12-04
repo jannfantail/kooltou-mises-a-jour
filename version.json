@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.23",
-    "build":  29,
-    "notes":  "Invitations : Accepter, Peut-être ou Refuser met le calendrier à jour et répond à l\u0027organisateur tout seul. Glisser une pièce jointe sur le bureau (Windows). Ranger les dossiers en les glissant. Règles qui rangent le courrier dans un dossier au choix (clic droit \u003e Créer une règle…), et règles proposées par l\u0027IA d\u0027après tes dossiers.",
+    "version":  "0.6.24",
+    "build":  30,
+    "notes":  "Correctif : Kooltou pouvait s\u0027ouvrir sans compte si une version plus ancienne avait été lancée entre-temps. Les comptes n\u0027étaient pas perdus.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.23-arm.apk",
-                                      "sha256":  "abed79925460473129ffb2c8bc545bc547c12c7c6e10ea052a618bef165bd67b",
-                                      "size":  18039425
+                                      "file":  "kooltou-0.6.24-arm.apk",
+                                      "sha256":  "2829003fca5c89507eb699babe32eafb46d03b4e88f26485688dd319f1e346ca",
+                                      "size":  18040201
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.23-arm64.apk",
-                                        "sha256":  "130918822770383b965b0bf868f44ad2f3b7166fce586759e0131503c7c9985a",
-                                        "size":  18544813
+                                        "file":  "kooltou-0.6.24-arm64.apk",
+                                        "sha256":  "a478151d07fcd8fde7c64f9bdd6ededb729c4cdab8cc76a76bc19725a556fd3d",
+                                        "size":  18545929
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.23-windows.zip",
-                                  "sha256":  "1c6c8745ab968631149f39592155d7b878eaed4bafa2dbb97381337b90ab9cd4",
-                                  "size":  22822503
+                                  "file":  "kooltou-0.6.24-windows.zip",
+                                  "sha256":  "29b133ef4966dc8841480890a074711e017ea3e5a89792f2a53c1c0d27fd7cf6",
+                                  "size":  22823519
                               }
               }
 }
