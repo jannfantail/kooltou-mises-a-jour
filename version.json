@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.22",
-    "build":  28,
-    "notes":  "Double-clic sur un e-mail : il s\u0027ouvre dans sa propre fenêtre (déplaçable, réductible). La rédaction s\u0027ouvre aussi dans une fenêtre à part : on peut lire et écrire en même temps.",
+    "version":  "0.6.23",
+    "build":  29,
+    "notes":  "Invitations : Accepter, Peut-être ou Refuser met le calendrier à jour et répond à l\u0027organisateur tout seul. Glisser une pièce jointe sur le bureau (Windows). Ranger les dossiers en les glissant. Règles qui rangent le courrier dans un dossier au choix (clic droit \u003e Créer une règle…), et règles proposées par l\u0027IA d\u0027après tes dossiers.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.22-arm.apk",
-                                      "sha256":  "eaaf9cbdf4b13cb34142e03e55b257025c61c06595dda4bb580c4e7c820b55fb",
-                                      "size":  18003105
+                                      "file":  "kooltou-0.6.23-arm.apk",
+                                      "sha256":  "abed79925460473129ffb2c8bc545bc547c12c7c6e10ea052a618bef165bd67b",
+                                      "size":  18039425
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.22-arm64.apk",
-                                        "sha256":  "2d7867b0b183a9ac28f3f0be7fe2cda66f67d62d6b309bf9f102e0c61e640e22",
-                                        "size":  18518101
+                                        "file":  "kooltou-0.6.23-arm64.apk",
+                                        "sha256":  "130918822770383b965b0bf868f44ad2f3b7166fce586759e0131503c7c9985a",
+                                        "size":  18544813
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.22-windows.zip",
-                                  "sha256":  "9c432bf4de3707ce2d15a8fe4e45e27200541ea1fa1ea86cea8f93598da4a997",
-                                  "size":  22784642
+                                  "file":  "kooltou-0.6.23-windows.zip",
+                                  "sha256":  "1c6c8745ab968631149f39592155d7b878eaed4bafa2dbb97381337b90ab9cd4",
+                                  "size":  22822503
                               }
               }
 }
