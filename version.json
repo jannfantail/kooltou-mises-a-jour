@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.25",
-    "build":  31,
-    "notes":  "Téléphone : en écrivant un message, le texte reste visible quand le clavier s\u0027ouvre.",
+    "version":  "0.6.26",
+    "build":  32,
+    "notes":  "Rédaction : nouveau bouton « Annuler » pour abandonner un message (corbeille sur téléphone). Sur téléphone, la touche retour propose de garder un brouillon.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.25-arm.apk",
-                                      "sha256":  "021566b4ee36cebd87993457bfb5395b7a8ca0cf5b0884be57369417caccc2bd",
-                                      "size":  18037801
+                                      "file":  "kooltou-0.6.26-arm.apk",
+                                      "sha256":  "520cbbb02b16c53a483d36fb8ad02d89c2b8958d5d2f4941bfac5b223d3ebbc4",
+                                      "size":  18036429
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.25-arm64.apk",
-                                        "sha256":  "21842ce91b4baad09991df33497f87347cbcc1fc1b80da3e453e640dfa6bcbf4",
-                                        "size":  18545849
+                                        "file":  "kooltou-0.6.26-arm64.apk",
+                                        "sha256":  "4b145742ebb7e4b1080b2758f901c96d07f07379ef4907b113369ef683e957e9",
+                                        "size":  18544709
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.25-windows.zip",
-                                  "sha256":  "68008f33d67d5e21eae0b60a4704ff962ff9ba04e67c2492e6fc5771499afce2",
-                                  "size":  22822688
+                                  "file":  "kooltou-0.6.26-windows.zip",
+                                  "sha256":  "5dcedb92625c4e2212465fc6d782799a0fd38fddf3543d497152a955888fa8ae",
+                                  "size":  22823891
                               }
               }
 }
