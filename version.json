@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.26",
-    "build":  32,
-    "notes":  "Rédaction : nouveau bouton « Annuler » pour abandonner un message (corbeille sur téléphone). Sur téléphone, la touche retour propose de garder un brouillon.",
+    "version":  "0.6.27",
+    "build":  33,
+    "notes":  "Téléphone : toucher une pièce jointe l\u0027ouvre dans l\u0027application qui convient (une carte de contact .vcf s\u0027ouvre dans Contacts pour l\u0027enregistrer). Appui long : menu « Enregistrer sous… ».",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.26-arm.apk",
-                                      "sha256":  "520cbbb02b16c53a483d36fb8ad02d89c2b8958d5d2f4941bfac5b223d3ebbc4",
-                                      "size":  18036429
+                                      "file":  "kooltou-0.6.27-arm.apk",
+                                      "sha256":  "f0580fe827d55c6eca346328f7eacb85a7bd8dbfa753498c4e864eab9c70a488",
+                                      "size":  18037609
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.26-arm64.apk",
-                                        "sha256":  "4b145742ebb7e4b1080b2758f901c96d07f07379ef4907b113369ef683e957e9",
-                                        "size":  18544709
+                                        "file":  "kooltou-0.6.27-arm64.apk",
+                                        "sha256":  "08019769b15ac975caeba82f56a5bd5e543633c3b8277cbe36843110175d0e0e",
+                                        "size":  18544577
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.26-windows.zip",
-                                  "sha256":  "5dcedb92625c4e2212465fc6d782799a0fd38fddf3543d497152a955888fa8ae",
-                                  "size":  22823891
+                                  "file":  "kooltou-0.6.27-windows.zip",
+                                  "sha256":  "6bce5fce342af3756881b3f76fcccf011c9e0bc03be07d3e3d40c3dbfbac5c80",
+                                  "size":  22824313
                               }
               }
 }
