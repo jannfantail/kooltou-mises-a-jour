@@ -1,27 +1,22 @@
 {
-  "version": "0.6.24",
-  "build": 30,
-  "notes": "Correctif : Kooltou pouvait s'ouvrir sans compte si une version plus ancienne avait été lancée entre-temps. Les comptes n'étaient pas perdus.",
-  "files": {
-    "android-arm": {
-      "file": "kooltou-0.6.24-arm.apk",
-      "sha256": "2829003fca5c89507eb699babe32eafb46d03b4e88f26485688dd319f1e346ca",
-      "size": 18040201
-    },
-    "android-arm64": {
-      "file": "kooltou-0.6.24-arm64.apk",
-      "sha256": "a478151d07fcd8fde7c64f9bdd6ededb729c4cdab8cc76a76bc19725a556fd3d",
-      "size": 18545929
-    },
-    "windows": {
-      "file": "kooltou-0.6.24-windows.zip",
-      "sha256": "29b133ef4966dc8841480890a074711e017ea3e5a89792f2a53c1c0d27fd7cf6",
-      "size": 22823519
-    },
-    "linux": {
-      "file": "kooltou-0.6.24-linux-amd64.deb",
-      "sha256": "74f0998fa8ddb42bab4fb917a895ac3b4f69ea8c788e0161f6dc3eed49c96192",
-      "size": 16571976
-    }
-  }
+    "version":  "0.6.25",
+    "build":  31,
+    "notes":  "Téléphone : en écrivant un message, le texte reste visible quand le clavier s\u0027ouvre.",
+    "files":  {
+                  "android-arm":  {
+                                      "file":  "kooltou-0.6.25-arm.apk",
+                                      "sha256":  "021566b4ee36cebd87993457bfb5395b7a8ca0cf5b0884be57369417caccc2bd",
+                                      "size":  18037801
+                                  },
+                  "android-arm64":  {
+                                        "file":  "kooltou-0.6.25-arm64.apk",
+                                        "sha256":  "21842ce91b4baad09991df33497f87347cbcc1fc1b80da3e453e640dfa6bcbf4",
+                                        "size":  18545849
+                                    },
+                  "windows":  {
+                                  "file":  "kooltou-0.6.25-windows.zip",
+                                  "sha256":  "68008f33d67d5e21eae0b60a4704ff962ff9ba04e67c2492e6fc5771499afce2",
+                                  "size":  22822688
+                              }
+              }
 }
