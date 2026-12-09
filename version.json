@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.30",
-    "build":  36,
-    "notes":  "Gemini (Google) rejoint Claude et ChatGPT :\n- Clé API à créer sur aistudio.google.com, à coller dans Paramètres \u003e Assistant IA, puis choisir un modèle.\n- Nouveau réglage « IA pour le tri » : par exemple Gemini pour trier, Claude pour le reste.",
+    "version":  "0.6.31",
+    "build":  37,
+    "notes":  "- Au démarrage, Kooltou montre son icône, puis le programme apparaît en fondu. Sur Android, la vraie icône « K » remplace l\u0027icône par défaut.\n- Relancer si pas de réponse : clic droit sur un message envoyé. Une tâche « À relancer » est créée ; elle se termine toute seule si une réponse arrive, sinon Kooltou te prévient le jour venu.\n- Modèles de l\u0027école tout prêts (Paramètres \u003e Modèles) : inscription, vol annulé (météo), bon cadeau, demande de disponibilités.\n- Recherche en phrase simple : tape « la facture Supair de l\u0027automne », puis clique l\u0027étoile dans la zone de recherche.\n- Factures sur l\u0027ordinateur (Paramètres \u003e Règles) : les PDF de tes fournisseurs copiés tout seuls dans un dossier.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.30-arm.apk",
-                                      "sha256":  "3a44f316154b0b26b4da508a7d4f40826036f3db9bf5a44a179ffd576b70c174",
-                                      "size":  18062741
+                                      "file":  "kooltou-0.6.31-arm.apk",
+                                      "sha256":  "c6100d4d77f1f7fcc6680536df8c75d8468bce8657edfa1a78e87c8e7da28c58",
+                                      "size":  18099008
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.30-arm64.apk",
-                                        "sha256":  "338a7d71293866f0c23485fc22be2c3e41a6e33028e231a4002d2121bcbfd401",
-                                        "size":  18581469
+                                        "file":  "kooltou-0.6.31-arm64.apk",
+                                        "sha256":  "29e7c30befb75ec410c76ade526ec24e86c5d8abe54abb34b27a3f8dcfc612f4",
+                                        "size":  18608084
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.30-windows.zip",
-                                  "sha256":  "299b0a2e6baaaf6cb87c2ac752fd7786be0728d4da0fa0ae7a4fd8eb45191fa7",
-                                  "size":  22855446
+                                  "file":  "kooltou-0.6.31-windows.zip",
+                                  "sha256":  "db34cff22b561fb199f242d6867b299b24bcadb56142a06dd85d8b7e1aadc343",
+                                  "size":  22895065
                               }
               }
 }
