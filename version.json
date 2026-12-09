@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.32",
-    "build":  38,
-    "notes":  "- Fiche Gestion École sous l\u0027en-tête du message : quand un élève ou un client écrit, Kooltou montre ses stages, ses vols biplace et ce qu\u0027il doit encore. Clique la flèche pour le détail, ou l\u0027icône pour ouvrir sa fiche dans Gestion École. Il faut le jeton du planning biplace (Paramètres \u003e Comptes).",
+    "version":  "0.6.33",
+    "build":  39,
+    "notes":  "- Au démarrage, l\u0027icône de Kooltou s\u0027affiche seule, détourée, au milieu de l\u0027écran pendant environ 5 secondes, puis le programme s\u0027ouvre. Un clic sur l\u0027icône la fait partir tout de suite.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.32-arm.apk",
-                                      "sha256":  "94072d8619d558e73e43636eb7908e063fba53d59ce59244315ad6eff46cccf3",
-                                      "size":  18115972
+                                      "file":  "kooltou-0.6.33-arm.apk",
+                                      "sha256":  "a24fd0b52b09a4503ef2a40fba425aeeb147a85c056f2c4e06393448d7830551",
+                                      "size":  18115988
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.32-arm64.apk",
-                                        "sha256":  "fcf8c3c282de2a005aa971ce251efd85063861b505843e7bb9c8a5579cad0e7b",
-                                        "size":  18620940
+                                        "file":  "kooltou-0.6.33-arm64.apk",
+                                        "sha256":  "9343bf5a70ba60ad150d579fa0a6e70ec7e29bc925250b369e7f37ff7b578ad8",
+                                        "size":  18620880
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.32-windows.zip",
-                                  "sha256":  "f1602cb60ddf059d52158e0100069c9e71d9cfd2a11400f5a9a7f7f16b53cf75",
-                                  "size":  22910315
+                                  "file":  "kooltou-0.6.33-windows.zip",
+                                  "sha256":  "32db2a1979f19d661c384849467e48a48f17a7c099975d3339e01c3811c4c24a",
+                                  "size":  22915943
                               }
               }
 }
