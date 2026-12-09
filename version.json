@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.28",
-    "build":  34,
-    "notes":  "Un message supprimé ou déplacé ne réapparaît plus dans son ancien dossier (boîte de réception) pendant que le serveur le range.",
+    "version":  "0.6.29",
+    "build":  35,
+    "notes":  "Tri par l\u0027IA revu :\n- « Trier » prend les messages pas encore triés, 50 à la fois, puis « Lot suivant ».\n- Chaque proposition se corrige : priorité, action, « Ranger dans » un de tes dossiers.\n- Icône de règle : faire toujours pareil pour cet expéditeur, sans IA.\n- Tes consignes de tri (Paramètres \u003e Assistant IA) sont jointes à chaque tri.\n- Tri automatique des nouveaux messages (éteint au départ) : onglet Prioritaire ou Autres seulement, plafond par jour.\n- Les déplacements du tri peuvent être annulés (Grand ménage \u003e Annuler).",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.28-arm.apk",
-                                      "sha256":  "98fbe5496f01d89f9c5336a30b274759d50f1316fed78f4ecc572ba010c97c09",
-                                      "size":  18031969
+                                      "file":  "kooltou-0.6.29-arm.apk",
+                                      "sha256":  "bff5ff5fdaaa0852736bfa16f97f3800b27dec5b632640b1c1d0dee4772db01f",
+                                      "size":  18063353
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.28-arm64.apk",
-                                        "sha256":  "9f3b8d63f7c3d96e99b9dbbd694388747086ea0135f729e9fc5355217c9fd5f8",
-                                        "size":  18546753
+                                        "file":  "kooltou-0.6.29-arm64.apk",
+                                        "sha256":  "aef5baa9f00caad063b643bcc27cf5031bfd1c09acec28cd4648bc3fae872d34",
+                                        "size":  18578133
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.28-windows.zip",
-                                  "sha256":  "bd545a2167acc7a420545e4e21f012fab61de54f6ba30031b1120d65fe8bbe05",
-                                  "size":  22829311
+                                  "file":  "kooltou-0.6.29-windows.zip",
+                                  "sha256":  "7afd6c6fdf1b3420dd5a69ab8ccc815e0e09fed14d281636fa717b4151f5e134",
+                                  "size":  22852432
                               }
               }
 }
