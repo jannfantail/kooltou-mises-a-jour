@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.31",
-    "build":  37,
-    "notes":  "- Au démarrage, Kooltou montre son icône, puis le programme apparaît en fondu. Sur Android, la vraie icône « K » remplace l\u0027icône par défaut.\n- Relancer si pas de réponse : clic droit sur un message envoyé. Une tâche « À relancer » est créée ; elle se termine toute seule si une réponse arrive, sinon Kooltou te prévient le jour venu.\n- Modèles de l\u0027école tout prêts (Paramètres \u003e Modèles) : inscription, vol annulé (météo), bon cadeau, demande de disponibilités.\n- Recherche en phrase simple : tape « la facture Supair de l\u0027automne », puis clique l\u0027étoile dans la zone de recherche.\n- Factures sur l\u0027ordinateur (Paramètres \u003e Règles) : les PDF de tes fournisseurs copiés tout seuls dans un dossier.",
+    "version":  "0.6.32",
+    "build":  38,
+    "notes":  "- Fiche Gestion École sous l\u0027en-tête du message : quand un élève ou un client écrit, Kooltou montre ses stages, ses vols biplace et ce qu\u0027il doit encore. Clique la flèche pour le détail, ou l\u0027icône pour ouvrir sa fiche dans Gestion École. Il faut le jeton du planning biplace (Paramètres \u003e Comptes).",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.31-arm.apk",
-                                      "sha256":  "c6100d4d77f1f7fcc6680536df8c75d8468bce8657edfa1a78e87c8e7da28c58",
-                                      "size":  18099008
+                                      "file":  "kooltou-0.6.32-arm.apk",
+                                      "sha256":  "94072d8619d558e73e43636eb7908e063fba53d59ce59244315ad6eff46cccf3",
+                                      "size":  18115972
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.31-arm64.apk",
-                                        "sha256":  "29e7c30befb75ec410c76ade526ec24e86c5d8abe54abb34b27a3f8dcfc612f4",
-                                        "size":  18608084
+                                        "file":  "kooltou-0.6.32-arm64.apk",
+                                        "sha256":  "fcf8c3c282de2a005aa971ce251efd85063861b505843e7bb9c8a5579cad0e7b",
+                                        "size":  18620940
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.31-windows.zip",
-                                  "sha256":  "db34cff22b561fb199f242d6867b299b24bcadb56142a06dd85d8b7e1aadc343",
-                                  "size":  22895065
+                                  "file":  "kooltou-0.6.32-windows.zip",
+                                  "sha256":  "f1602cb60ddf059d52158e0100069c9e71d9cfd2a11400f5a9a7f7f16b53cf75",
+                                  "size":  22910315
                               }
               }
 }
