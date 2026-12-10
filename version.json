@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.34",
-    "build":  40,
-    "notes":  "- Accusé de lecture : une case dans la rédaction demande au destinataire de confirmer la lecture (comme Outlook). La réponse s\u0027affiche sous le message envoyé.\n- Suivi d\u0027ouverture : une seconde case glisse une image invisible ; Kooltou indique quand et combien de fois le message a été ouvert (demande le jeton Gestion École).\n- Notification « Message lu » quand un message suivi est lu ou ouvert.\n- Quand quelqu\u0027un demande un accusé de lecture, Kooltou propose « Envoyer l\u0027accusé » ou « Ne pas envoyer ».",
+    "version":  "0.6.35",
+    "build":  41,
+    "notes":  "- Fenêtre étroite : l\u0027en-tête du message se range sur deux lignes (expéditeur, puis boutons et date) au lieu d\u0027écraser le nom de l\u0027expéditeur.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.34-arm.apk",
-                                      "sha256":  "6dae7e0044a4f92c9349ccd0e0dd3b053e72065c406933abb859d3e24124656e",
-                                      "size":  18141516
+                                      "file":  "kooltou-0.6.35-arm.apk",
+                                      "sha256":  "f31a93fd32788b55d74555310b1bb40f271d1f9eac7a337722650e190c861fc1",
+                                      "size":  18144448
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.34-arm64.apk",
-                                        "sha256":  "fb3f772230b314087721929d3ca1481d15d393ee165a17da3357925a78345b46",
-                                        "size":  18650728
+                                        "file":  "kooltou-0.6.35-arm64.apk",
+                                        "sha256":  "764edc083b779cf46b59cb11911d61eee65b6401a3c561bfdd0e9e79798207fd",
+                                        "size":  18652508
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.34-windows.zip",
-                                  "sha256":  "ec5a22c3a6fdbe9731e4bddefe1533410204f97a89ebb1e72ae102dc09cbc660",
-                                  "size":  22944717
+                                  "file":  "kooltou-0.6.35-windows.zip",
+                                  "sha256":  "d571bdc334e23a064d4eb42e6ddcf3fe14e210418e3ed3fbdf9ab44aa3fba161",
+                                  "size":  22944096
                               }
               }
 }
