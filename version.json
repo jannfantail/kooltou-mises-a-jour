@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.35",
-    "build":  41,
-    "notes":  "- Fenêtre étroite : l\u0027en-tête du message se range sur deux lignes (expéditeur, puis boutons et date) au lieu d\u0027écraser le nom de l\u0027expéditeur.",
+    "version":  "0.6.36",
+    "build":  42,
+    "notes":  "Sous Windows, un message ouvert à part et la rédaction s\u0027ouvrent dans de vraies fenêtres, qu\u0027on peut sortir de Kooltou (autre écran, barre des tâches).",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.35-arm.apk",
-                                      "sha256":  "f31a93fd32788b55d74555310b1bb40f271d1f9eac7a337722650e190c861fc1",
-                                      "size":  18144448
+                                      "file":  "kooltou-0.6.36-arm.apk",
+                                      "sha256":  "ba47e19884c89a7ccadc049f2ec7faf06d2585b9c4656fc94ab54c24199b0dd7",
+                                      "size":  18146588
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.35-arm64.apk",
-                                        "sha256":  "764edc083b779cf46b59cb11911d61eee65b6401a3c561bfdd0e9e79798207fd",
-                                        "size":  18652508
+                                        "file":  "kooltou-0.6.36-arm64.apk",
+                                        "sha256":  "d605c937c73746dc738d1b608c923d7f013461d7bfa4ce007cb6f2d2a6435253",
+                                        "size":  18650056
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.35-windows.zip",
-                                  "sha256":  "d571bdc334e23a064d4eb42e6ddcf3fe14e210418e3ed3fbdf9ab44aa3fba161",
-                                  "size":  22944096
+                                  "file":  "kooltou-0.6.36-windows.zip",
+                                  "sha256":  "b467e28c725745d014555f00c60b2df2e3dee8e35ff3038a3c8e4da229173f2f",
+                                  "size":  22952072
                               }
               }
 }
