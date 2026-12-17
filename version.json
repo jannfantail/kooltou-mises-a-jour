@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.36",
-    "build":  42,
-    "notes":  "Sous Windows, un message ouvert à part et la rédaction s\u0027ouvrent dans de vraies fenêtres, qu\u0027on peut sortir de Kooltou (autre écran, barre des tâches).",
+    "version":  "0.6.37",
+    "build":  43,
+    "notes":  "Android : nouvelle icône de notification en haut de l\u0027écran (enveloppe pour le courrier, calendrier pour les rappels) au lieu d\u0027un carré.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.36-arm.apk",
-                                      "sha256":  "ba47e19884c89a7ccadc049f2ec7faf06d2585b9c4656fc94ab54c24199b0dd7",
-                                      "size":  18146588
+                                      "file":  "kooltou-0.6.37-arm.apk",
+                                      "sha256":  "e2892cd2c2b480b0f93c3bd3cffecfd740fe80712b34ca72e098fa503df98459",
+                                      "size":  18149548
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.36-arm64.apk",
-                                        "sha256":  "d605c937c73746dc738d1b608c923d7f013461d7bfa4ce007cb6f2d2a6435253",
-                                        "size":  18650056
+                                        "file":  "kooltou-0.6.37-arm64.apk",
+                                        "sha256":  "e5a3b331fdc439b2f465e2954339763e259a68a42b0916d457acb385dc366dba",
+                                        "size":  18654872
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.36-windows.zip",
-                                  "sha256":  "b467e28c725745d014555f00c60b2df2e3dee8e35ff3038a3c8e4da229173f2f",
-                                  "size":  22952072
+                                  "file":  "kooltou-0.6.37-windows.zip",
+                                  "sha256":  "6c52d85874518f2cd832d9e59e0689050e7235ebdce5e3fb54b5dde334b6013a",
+                                  "size":  22952939
                               }
               }
 }

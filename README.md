@@ -1,12 +1,12 @@
 # Kooltou - mises a jour
 
-Version en cours : **0.6.36**
+Version en cours : **0.6.37**
 
 ## Premiere installation
 
-- Telephone ou tablette Android : [kooltou-0.6.36-arm64.apk](https://github.com/jannfantail/kooltou-mises-a-jour/raw/main/kooltou-0.6.36-arm64.apk)
-- Ancien appareil Android (si le premier est refuse) : [kooltou-0.6.36-arm.apk](https://github.com/jannfantail/kooltou-mises-a-jour/raw/main/kooltou-0.6.36-arm.apk)
-- Windows : [kooltou-0.6.36-windows.zip](https://github.com/jannfantail/kooltou-mises-a-jour/raw/main/kooltou-0.6.36-windows.zip)
+- Telephone ou tablette Android : [kooltou-0.6.37-arm64.apk](https://github.com/jannfantail/kooltou-mises-a-jour/raw/main/kooltou-0.6.37-arm64.apk)
+- Ancien appareil Android (si le premier est refuse) : [kooltou-0.6.37-arm.apk](https://github.com/jannfantail/kooltou-mises-a-jour/raw/main/kooltou-0.6.37-arm.apk)
+- Windows : [kooltou-0.6.37-windows.zip](https://github.com/jannfantail/kooltou-mises-a-jour/raw/main/kooltou-0.6.37-windows.zip)
 
 Ensuite, Kooltou se met a jour tout seul.
 
