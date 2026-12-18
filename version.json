@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.37",
-    "build":  43,
-    "notes":  "Android : nouvelle icône de notification en haut de l\u0027écran (enveloppe pour le courrier, calendrier pour les rappels) au lieu d\u0027un carré.",
+    "version":  "0.6.38",
+    "build":  44,
+    "notes":  "Exporter / Importer (Réglages \u003e Transférer) : Kooltou ne gèle plus pendant le chiffrement ; sur le téléphone, plus de « Kooltou ne répond pas ».",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.37-arm.apk",
-                                      "sha256":  "e2892cd2c2b480b0f93c3bd3cffecfd740fe80712b34ca72e098fa503df98459",
-                                      "size":  18149548
+                                      "file":  "kooltou-0.6.38-arm.apk",
+                                      "sha256":  "35b826fe204d9613d75292d431030c546855de0f157de12639817acef81229fb",
+                                      "size":  18149460
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.37-arm64.apk",
-                                        "sha256":  "e5a3b331fdc439b2f465e2954339763e259a68a42b0916d457acb385dc366dba",
-                                        "size":  18654872
+                                        "file":  "kooltou-0.6.38-arm64.apk",
+                                        "sha256":  "bf8f2193cbee17a6d6a0bbd3299235fb78c4bfcaa518352579e4b8fc070305d7",
+                                        "size":  18654676
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.37-windows.zip",
-                                  "sha256":  "6c52d85874518f2cd832d9e59e0689050e7235ebdce5e3fb54b5dde334b6013a",
-                                  "size":  22952939
+                                  "file":  "kooltou-0.6.38-windows.zip",
+                                  "sha256":  "db88f95905564dd8bed0b4e4c20e6d29d222c5fc8439359416e80ef719c59526",
+                                  "size":  22953403
                               }
               }
 }
