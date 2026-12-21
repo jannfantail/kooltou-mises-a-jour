@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.38",
-    "build":  44,
-    "notes":  "Exporter / Importer (Réglages \u003e Transférer) : Kooltou ne gèle plus pendant le chiffrement ; sur le téléphone, plus de « Kooltou ne répond pas ».",
+    "version":  "0.6.39",
+    "build":  45,
+    "notes":  "Rédaction : nouveau bouton « Corriger » dans la barre d\u0027outils. L\u0027IA corrige l\u0027orthographe et la grammaire (tout le texte, ou le passage sélectionné) et te montre la proposition avant de remplacer.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.38-arm.apk",
-                                      "sha256":  "35b826fe204d9613d75292d431030c546855de0f157de12639817acef81229fb",
-                                      "size":  18149460
+                                      "file":  "kooltou-0.6.39-arm.apk",
+                                      "sha256":  "268daa89550167789c3c1e7a7b082b201622c6cdbdfcfaf16bca73c99c3b2c26",
+                                      "size":  18150264
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.38-arm64.apk",
-                                        "sha256":  "bf8f2193cbee17a6d6a0bbd3299235fb78c4bfcaa518352579e4b8fc070305d7",
-                                        "size":  18654676
+                                        "file":  "kooltou-0.6.39-arm64.apk",
+                                        "sha256":  "6105beaffd8eadf0f1fcdc6f96c7ddd840c7db09e3a645e1f369606182af7b78",
+                                        "size":  18655356
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.38-windows.zip",
-                                  "sha256":  "db88f95905564dd8bed0b4e4c20e6d29d222c5fc8439359416e80ef719c59526",
-                                  "size":  22953403
+                                  "file":  "kooltou-0.6.39-windows.zip",
+                                  "sha256":  "24aa388f3c1e075cf21bc775a90a82aff651d8663e3f533b2c1f856bd4500597",
+                                  "size":  22954017
                               }
               }
 }
