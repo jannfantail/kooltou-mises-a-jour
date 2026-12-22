@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.40",
-    "build":  46,
-    "notes":  "Lecture : le texte des messages se zoome (deux doigts sur le téléphone, Ctrl + molette sur l\u0027ordinateur, ou boutons − / + en haut à droite du message). Le texte écrit en tout petit par l\u0027expéditeur est agrandi automatiquement.",
+    "version":  "0.6.41",
+    "build":  47,
+    "notes":  "Demandes des sites (formulaires) : « Répondre » écrit maintenant au client, plus à l\u0027adresse noreply. L\u0027inscription Biplace reprend aussi l\u0027e-mail du client.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.40-arm.apk",
-                                      "sha256":  "38084ebe3cb2188a6db64cc7cfb871c79ef7e32aa7e013d7e7938bd5ed0357ae",
-                                      "size":  18151064
+                                      "file":  "kooltou-0.6.41-arm.apk",
+                                      "sha256":  "06479a973b50e4e26bd41430f07d6feed75597d06756db5c106fc23fed0d7885",
+                                      "size":  18153356
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.40-arm64.apk",
-                                        "sha256":  "5159365ea653b7ed4371418ffd3ad31a0adcc3272a64c7e76a81b75fed120bad",
-                                        "size":  18663204
+                                        "file":  "kooltou-0.6.41-arm64.apk",
+                                        "sha256":  "83dbc2cbc6c6e04849e4d17240b78327f56c52e1800f121a1c36fe4d9d8393a3",
+                                        "size":  18665964
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.40-windows.zip",
-                                  "sha256":  "acd5c92f31af4f25836dd2041ced1a280a8cb2ce11132d4fe4bf6f1779a8e0de",
-                                  "size":  22963565
+                                  "file":  "kooltou-0.6.41-windows.zip",
+                                  "sha256":  "99feed26f8b84c8eb2a7ce253e7ca2c4d37204c1ff6cdd5731cc114b3c0d513a",
+                                  "size":  22966403
                               }
               }
 }
