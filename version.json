@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.39",
-    "build":  45,
-    "notes":  "Rédaction : nouveau bouton « Corriger » dans la barre d\u0027outils. L\u0027IA corrige l\u0027orthographe et la grammaire (tout le texte, ou le passage sélectionné) et te montre la proposition avant de remplacer.",
+    "version":  "0.6.40",
+    "build":  46,
+    "notes":  "Lecture : le texte des messages se zoome (deux doigts sur le téléphone, Ctrl + molette sur l\u0027ordinateur, ou boutons − / + en haut à droite du message). Le texte écrit en tout petit par l\u0027expéditeur est agrandi automatiquement.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.39-arm.apk",
-                                      "sha256":  "268daa89550167789c3c1e7a7b082b201622c6cdbdfcfaf16bca73c99c3b2c26",
-                                      "size":  18150264
+                                      "file":  "kooltou-0.6.40-arm.apk",
+                                      "sha256":  "38084ebe3cb2188a6db64cc7cfb871c79ef7e32aa7e013d7e7938bd5ed0357ae",
+                                      "size":  18151064
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.39-arm64.apk",
-                                        "sha256":  "6105beaffd8eadf0f1fcdc6f96c7ddd840c7db09e3a645e1f369606182af7b78",
-                                        "size":  18655356
+                                        "file":  "kooltou-0.6.40-arm64.apk",
+                                        "sha256":  "5159365ea653b7ed4371418ffd3ad31a0adcc3272a64c7e76a81b75fed120bad",
+                                        "size":  18663204
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.39-windows.zip",
-                                  "sha256":  "24aa388f3c1e075cf21bc775a90a82aff651d8663e3f533b2c1f856bd4500597",
-                                  "size":  22954017
+                                  "file":  "kooltou-0.6.40-windows.zip",
+                                  "sha256":  "acd5c92f31af4f25836dd2041ced1a280a8cb2ce11132d4fe4bf6f1779a8e0de",
+                                  "size":  22963565
                               }
               }
 }
