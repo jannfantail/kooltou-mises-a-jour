@@ -1,22 +1,22 @@
 {
-    "version":  "0.6.41",
-    "build":  47,
-    "notes":  "Demandes des sites (formulaires) : « Répondre » écrit maintenant au client, plus à l\u0027adresse noreply. L\u0027inscription Biplace reprend aussi l\u0027e-mail du client.",
+    "version":  "0.6.42",
+    "build":  48,
+    "notes":  "Calendrier : une couleur par activité (biplace vert, initiation orange, stage violet, journée école bleu-vert, staff gris-bleu, vacances gris), avec une légende.",
     "files":  {
                   "android-arm":  {
-                                      "file":  "kooltou-0.6.41-arm.apk",
-                                      "sha256":  "06479a973b50e4e26bd41430f07d6feed75597d06756db5c106fc23fed0d7885",
-                                      "size":  18153356
+                                      "file":  "kooltou-0.6.42-arm.apk",
+                                      "sha256":  "24a6a02f3f58792a40ac91aecf42820001ed85904aec99c1f38385d27e327766",
+                                      "size":  18152552
                                   },
                   "android-arm64":  {
-                                        "file":  "kooltou-0.6.41-arm64.apk",
-                                        "sha256":  "83dbc2cbc6c6e04849e4d17240b78327f56c52e1800f121a1c36fe4d9d8393a3",
-                                        "size":  18665964
+                                        "file":  "kooltou-0.6.42-arm64.apk",
+                                        "sha256":  "930e23fb7da62c400f4ac3471df9d14b916fc058fb9188183057541338fea170",
+                                        "size":  18668984
                                     },
                   "windows":  {
-                                  "file":  "kooltou-0.6.41-windows.zip",
-                                  "sha256":  "99feed26f8b84c8eb2a7ce253e7ca2c4d37204c1ff6cdd5731cc114b3c0d513a",
-                                  "size":  22966403
+                                  "file":  "kooltou-0.6.42-windows.zip",
+                                  "sha256":  "9c4f2c69b2dc45b4326457e5367d51b39d1e75f71d2588c9327827c02ee018db",
+                                  "size":  22970854
                               }
               }
 }
